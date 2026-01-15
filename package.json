@@ -1,0 +1,21 @@
+{
+  "name": "brevobackendpoc",
+  "version": "1.0.0",
+  "description": "Brevo Api Integration POC for Aerohyre project",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "author": "Harsh Shrivastava",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.13.2",
+    "cors": "^2.8.5",
+    "csv-parser": "^3.2.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "fs": "^0.0.1-security",
+    "multer": "^2.0.2"
+  }
+}
